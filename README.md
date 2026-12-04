@@ -80,29 +80,13 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-| S. No. | Field current If (A) | Generated EMF Eg (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="267" height="270" alt="observation 1" src="https://github.com/user-attachments/assets/49141731-3be8-40d9-b4ed-29d41f404701" />
+
 
 ### B. Load test
 
-| S. No. | Load current IL (A) | Load voltage VL (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+<img width="342" height="286" alt="observation 2" src="https://github.com/user-attachments/assets/9dd5aa9c-d3ba-4500-99bd-6de516c455ea" />
+
 
 ## FORMULA
 
@@ -114,13 +98,11 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 <img width="630" height="255" alt="graph 1" src="https://github.com/user-attachments/assets/1e74b778-8aec-4961-8f15-39f57bff23f6" />
-<img width="267" height="270" alt="observation 1" src="https://github.com/user-attachments/assets/49141731-3be8-40d9-b4ed-29d41f404701" />
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 <img width="1122" height="357" alt="graph 2" src="https://github.com/user-attachments/assets/fd798f9e-4b52-4128-8093-9b5f89ea6ade" />
-<img width="342" height="286" alt="observation 2" src="https://github.com/user-attachments/assets/9dd5aa9c-d3ba-4500-99bd-6de516c455ea" />
 
 **Figure 5:** Load characteristics
 
