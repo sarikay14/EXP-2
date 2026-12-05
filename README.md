@@ -2,7 +2,7 @@
 
 | **Name:** |SARIKA Y | **Reg. No.:** |26016963  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |**04/12/2026** | **Batch / Section:** | **26ODJ102** |
 
 ---
 
@@ -56,7 +56,11 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1599" height="982" alt="WhatsApp Image 2026-12-05 at 8 04 02 PM (1)" src="https://github.com/user-attachments/assets/b815b328-cb9c-45e5-9f79-f8f742c5e7b5" />
+
+<img width="1600" height="928" alt="WhatsApp Image 2026-12-05 at 8 04 02 PM" src="https://github.com/user-attachments/assets/e30dce5f-0f17-4b5c-a882-d67d611c4d8c" />
+
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -80,13 +84,31 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-<img width="267" height="270" alt="observation 1" src="https://github.com/user-attachments/assets/49141731-3be8-40d9-b4ed-29d41f404701" />
+
+
+| S. No. |Generated EMF Eg (V)  | Field current If (A) |
+|:---:|:---:|:---:|
+| 1 |0 | 0|
+| 2 |115 |0.16 |
+| 3 |120 |0.18 |
+| 4 |129 |0.21 |
+| 5 |135 |0.24 |
+| 6 |138 |0.28 |
+
 
 
 ### B. Load test
 
-<img width="342" height="286" alt="observation 2" src="https://github.com/user-attachments/assets/9dd5aa9c-d3ba-4500-99bd-6de516c455ea" />
 
+| S. No. | Load current IL (A) | Load voltage VL (V) |
+|:---:|:---:|:---:|
+| 1 |1.2 |220 |
+| 2 |2.8 |212 |
+| 3 |3.6 |205 |
+| 4 |5.5 |200 |
+| 5 |10.2 |184 |
+| 6 |12.7 |176 |
+| 7 |11 |179 |
 
 ## FORMULA
 
@@ -97,11 +119,17 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 ## MODEL GRAPH
 
 ### A. Open circuit characteristics (If vs Eg)
+
+<img width="1600" height="1025" alt="WhatsApp Image 2026-12-05 at 8 04 04 PM" src="https://github.com/user-attachments/assets/6a637f47-06cd-4e54-ac0a-4cb6bb2e3d33" />
+
 <img width="630" height="255" alt="graph 1" src="https://github.com/user-attachments/assets/1e74b778-8aec-4961-8f15-39f57bff23f6" />
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
+
+<img width="1600" height="879" alt="WhatsApp Image 2026-12-05 at 8 04 07 PM (1)" src="https://github.com/user-attachments/assets/2dd6593f-9bca-4b6e-ad68-d648e85190c8" />
+
 <img width="1122" height="357" alt="graph 2" src="https://github.com/user-attachments/assets/fd798f9e-4b52-4128-8093-9b5f89ea6ade" />
 
 **Figure 5:** Load characteristics
