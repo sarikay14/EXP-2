@@ -59,9 +59,6 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 <img width="1599" height="982" alt="WhatsApp Image 2026-12-05 at 8 04 02 PM (1)" src="https://github.com/user-attachments/assets/b815b328-cb9c-45e5-9f79-f8f742c5e7b5" />
 
 <img width="1600" height="928" alt="WhatsApp Image 2026-12-05 at 8 04 02 PM" src="https://github.com/user-attachments/assets/e30dce5f-0f17-4b5c-a882-d67d611c4d8c" />
-
-
-
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
 ## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
@@ -84,8 +81,6 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test
 
-
-
 | S. No. |Generated EMF Eg (V)  | Field current If (A) |
 |:---:|:---:|:---:|
 | 1 |0 | 0|
@@ -94,12 +89,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 | 4 |129 |0.21 |
 | 5 |135 |0.24 |
 | 6 |138 |0.28 |
-
-
-
 ### B. Load test
-
-
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
 | 1 |1.2 |220 |
@@ -111,7 +101,6 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 | 7 |11 |179 |
 
 ## FORMULA
-
 **Eg = VL + Ia Ra**, where **Ia = IL + If**
 
 Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
